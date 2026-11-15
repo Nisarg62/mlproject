@@ -25,7 +25,7 @@ dist/
 artifact/
 artifacts/
 logs/
-
+catboost_info/
 
 # Testing, coverage & linter caches
 .pytest_cache/
