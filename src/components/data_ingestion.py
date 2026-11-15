@@ -5,6 +5,8 @@ from src.logger import logger
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from dataclasses import dataclass
+from src.components.data_transformation import DataTransformation
+from src.components.data_transformation import DataTransformationConfig
 
 @dataclass
 class DataIngestionConfig:
@@ -43,4 +45,7 @@ class DataIngestion:
 
 if __name__ == "__main__":
     ob = DataIngestion()
-    ob.initiate_data_ingestion()
+    train_data_path, test_data_path = ob.initiate_data_ingestion()
+
+    data_trans_ob = DataTransformation()
+    data_trans_ob.initiate_data_transformation(train_data_path, test_data_path)
