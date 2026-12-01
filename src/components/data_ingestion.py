@@ -49,6 +49,6 @@ if __name__ == "__main__":
 
     data_trans_ob = DataTransformation()
     train_arr, test_arr, _ = data_trans_ob.initiate_data_transformation(train_data_path, test_data_path)
-
+    
     model_trainer_ob = ModelTrainer()
-    print(model_trainer_ob.initiate_model_trainer(train_arr, test_arr))  
+    print(model_trainer_ob.initiate_model_trainer(train_arr, test_arr))
